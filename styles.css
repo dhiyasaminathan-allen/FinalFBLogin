@@ -1,0 +1,140 @@
+body, h1, h2, p{
+  margin: 0px;
+}
+
+.heading {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(207, 207, 207);
+  padding-bottom: 80px;
+
+}
+
+#logo {
+  color: #1877F2;
+  font-size: 50px;
+  padding: 15px 0px;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.sign-up{
+  background-color: white;
+  width: 430px;
+  border-radius: 6px;
+}
+
+.form-heading{
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  
+}
+
+h2{
+  padding-bottom: 6px;
+  font-family: SFProDisplay-Bold,Helvetica,Arial,sans-serif;
+}
+
+.input-fields{
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+input, select{
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+  margin-bottom: 10px;
+
+
+}
+
+.half-width{
+  width: 48%;
+  display: flex;
+}
+
+.full-width{
+  display: flex;
+  width: 100%;
+}
+
+label{
+  font-size: 12px;
+  color: #606770;
+  padding-bottom: 7px;
+}
+
+.dob{
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.dob-quat{
+  width: 30%;
+  display: flex;
+}
+
+.gender-button{
+  border: 1px solid #ccc;
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.label-name{
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 15px;
+  color: black;
+  
+}
+
+
+.button{
+  margin: 0px;
+  width: auto; 
+}
+
+h6{
+      font-family: Helvetica, Arial, sans-serif;
+      color: #525050;
+}
+
+.sign-button{
+  background-color: rgb(41, 187, 41);
+  color: white;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 60px;
+  padding-right: 60px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bolder;
+}
+
+.button-sign{
+   margin-left: 27%;
+   margin-right: 27%;
+}
+
+.last-line{
+  display: flex;
+  justify-content: center;
+  color: rgb(60, 88, 250);
+  font-size: 15px;
+  font-weight: bolder;
+  padding: 20px;
+  cursor: pointer;
+}
+
